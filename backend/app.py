@@ -14,7 +14,7 @@ from urllib.parse import quote_plus
 import time
 import re
 
-GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "AIzaSyDX1b7E47JoEVoIh8JSQU0n24BGn3-IIMI")
+GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "Key_Hai_Bro")
 genai.configure(api_key=GEMINI_API_KEY)
 
 MAX_TEXT_LENGTH = 1024  
